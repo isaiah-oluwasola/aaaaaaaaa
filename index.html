@@ -21,8 +21,6 @@
       --border:#212a36; --border-soft:#1a212b; --accent:#22d47b; --accent-dark:#17a862; --accent-glow:rgba(34,212,123,.18);
       --text:#f2f5f8; --text-dim:#8d97a5; --text-faint:#586374; --danger:#ef5a5a; --blue:#3b9eff;
       --radius-lg:22px; --radius-md:16px; --radius-sm:11px;
-      --chat-wallpaper: none;
-      --chat-wallpaper-blur: 0px;
     }
     body.light-theme{
       --bg:#f0f2f5; --bg-elevated:#e4e6eb; --bg-card:#ffffff; --bg-card-2:#f0f2f5; --bg-input:#ffffff;
@@ -75,13 +73,6 @@
     .avatar-wrap{position:relative; flex-shrink:0;}
 
     .section-title{font-size:11.5px; font-weight:700; color:var(--text-faint); text-transform:uppercase; letter-spacing:.6px; padding:18px 20px 8px;}
-    .search-pill{margin:0 20px 14px; padding:12px 16px; background:var(--bg-card); border:1px solid var(--border-soft); border-radius:14px; display:flex; align-items:center; gap:10px; color:var(--text-faint); font-size:14px;}
-    .stories{display:flex; gap:16px; padding:4px 20px 18px; overflow-x:auto;}
-    .story{display:flex; flex-direction:column; align-items:center; gap:6px; flex-shrink:0;}
-    .story-ring{width:56px; height:56px; border-radius:50%; padding:2.5px; background:var(--bg-card-2); display:flex; align-items:center; justify-content:center;}
-    .story-ring img{width:100%; height:100%; border-radius:50%; object-fit:cover;}
-    .story span{font-size:11px; color:var(--text-dim); font-weight:500;}
-
     .chat-scroll{padding:16px 16px 10px; display:flex; flex-direction:column; gap:10px;}
     .chat-scroll.with-wallpaper{background-image:var(--chat-wallpaper); background-size:cover; background-position:center; background-blend-mode:overlay;}
     .day-chip{align-self:center; background:var(--bg-card); color:var(--text-faint); font-size:11px; font-weight:600; padding:5px 14px; border-radius:20px; margin:8px 0;}
@@ -89,15 +80,12 @@
     .bubble.in{align-self:flex-start; background:var(--bg-card-2); border-bottom-left-radius:4px; color:var(--text);}
     .bubble.out{align-self:flex-end; background:linear-gradient(135deg,var(--accent-dark),var(--accent)); color:#04140c; border-bottom-right-radius:4px; font-weight:500;}
     .bubble .ts{display:block; font-size:10px; margin-top:4px; opacity:.65; text-align:right;}
-    .bubble.out .ts{color:#04140c;}
-    .bubble.in .ts{color:var(--text-faint);}
     .bubble img{width:100%; border-radius:12px; display:block; margin-bottom:4px; max-width:220px;}
     .bubble .file-attachment{display:flex; align-items:center; gap:10px; padding:8px; background:rgba(0,0,0,.15); border-radius:10px; cursor:pointer; margin-bottom:2px; transition:.2s;}
     .bubble .file-attachment:hover{background:rgba(0,0,0,.25);}
     .bubble .file-attachment .file-icon{font-size:22px; flex-shrink:0;}
     .bubble .file-attachment .file-info{flex:1; min-width:0;}
     .bubble .file-attachment .file-name{font-size:13px; font-weight:600; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
-    .bubble .file-attachment .file-size{font-size:11px; opacity:.7;}
     .bubble .file-attachment .download-btn{font-size:11px; font-weight:700; padding:4px 8px; background:rgba(255,255,255,.2); border-radius:8px; flex-shrink:0;}
 
     .voice-msg{display:flex; align-items:center; gap:12px; min-width:160px; max-width:220px;}
@@ -122,8 +110,6 @@
     .gen-hero p{font-size:13px; color:var(--text-dim); line-height:1.5;}
     .gen-textarea{margin:18px 20px 0; background:var(--bg-input); border:1px solid var(--border); border-radius:16px; padding:14px 16px; color:var(--text); font-family:inherit; font-size:14px; width:calc(100% - 40px); height:88px; resize:none; outline:none;}
     .gen-textarea::placeholder{color:var(--text-faint);}
-    .gen-grid{display:grid; grid-template-columns:1fr 1fr; gap:10px; padding:16px 20px;}
-    .gen-grid img{width:100%; aspect-ratio:1; object-fit:cover; border-radius:14px; border:1px solid var(--border-soft);}
     .gen-actions{display:flex; gap:10px; padding:6px 20px 20px;}
     .gen-result-single{padding:16px 20px;}
     .gen-result-single img{width:100%; border-radius:16px; border:1px solid var(--border-soft);}
@@ -142,13 +128,8 @@
     .settings-row .label{flex:1;}
     .settings-row .label .t{font-size:14.5px; font-weight:600;}
     .settings-row .label .s{font-size:12px; color:var(--text-faint); margin-top:1px;}
-    .settings-row .val{font-size:12.5px; color:var(--text-faint); display:flex; align-items:center; gap:6px;}
     .settings-row.danger .label .t{color:var(--danger);}
     .settings-row.danger .ic{color:var(--danger);}
-    .toggle{width:44px; height:26px; border-radius:14px; background:var(--bg-card-2); position:relative; cursor:pointer; flex-shrink:0; border:1px solid var(--border); transition:.2s;}
-    .toggle.on{background:var(--accent); border-color:var(--accent);}
-    .toggle .knob{position:absolute; top:2px; left:2px; width:20px; height:20px; border-radius:50%; background:#fff; transition:.2s;}
-    .toggle.on .knob{left:20px;}
 
     .profile-card{display:flex; align-items:center; gap:14px; padding:18px 20px; background:var(--bg-card); margin:0 16px 16px; border-radius:16px; border:1px solid var(--border-soft); cursor:pointer;}
     .profile-card:active{background:var(--bg-card-2);}
@@ -183,26 +164,14 @@
     .find-hero .ic-wrap{width:90px; height:90px; border-radius:50%; background:var(--bg-card); display:flex; align-items:center; justify-content:center; margin:0 auto 18px; font-size:32px; color:var(--accent); border:1px solid var(--border-soft);}
     .find-hero h2{font-size:18px; font-weight:700; margin-bottom:6px;}
     .find-hero p{font-size:13px; color:var(--text-dim); line-height:1.5; max-width:260px; margin:0 auto;}
-    .num-field{display:flex; gap:10px; margin:20px 20px 14px;}
-    .num-field .country{background:var(--bg-input); border:1px solid var(--border); border-radius:14px; padding:0 14px; display:flex; align-items:center; gap:6px; font-size:14px; font-weight:600; flex-shrink:0;}
-    .num-field .field{flex:1; margin:0;}
     .recent-item{display:flex; align-items:center; justify-content:space-between; padding:12px 20px; border-bottom:1px solid var(--border-soft); cursor:pointer;}
     .recent-item:active{background:var(--bg-card);}
     .recent-item .l{display:flex; align-items:center; gap:12px; font-size:14px; color:var(--text);}
-    .recent-item i.fa-clock-rotate-left{color:var(--text-faint); font-size:13px;}
 
     .pp-wrap{flex:1; display:flex; flex-direction:column; align-items:center; padding:20px 30px;}
-    .pp-avatar{width:150px; height:150px; border-radius:50%; object-fit:cover; border:3px solid var(--accent); margin-bottom:20px; box-shadow:0 0 0 6px var(--accent-glow);}
     .pp-wrap h2{font-size:22px; font-weight:700;}
     .pp-wrap .num{color:var(--text-dim); font-size:14px; margin-top:4px; margin-bottom:18px;}
-    .mutuals{display:flex; align-items:center; gap:8px; margin-bottom:30px;}
-    .mutuals .stack{display:flex;}
-    .mutuals .stack img{width:30px; height:30px; border-radius:50%; border:2px solid var(--bg); object-fit:cover; margin-left:-10px;}
-    .mutuals .stack img:first-child{margin-left:0;}
-    .mutuals span{font-size:12.5px; color:var(--text-dim);}
     .pp-actions{width:100%; display:flex; flex-direction:column; gap:10px; margin-top:auto;}
-
-    .chip-count{background:var(--bg-card-2); color:var(--text-dim); font-size:11.5px; padding:2px 9px; border-radius:10px; font-weight:700;}
 
     .toast{position:fixed; bottom:100px; left:50%; transform:translateX(-50%); background:var(--bg-card-2); color:var(--text); padding:12px 24px; border-radius:30px; font-size:13.5px; font-weight:600; z-index:9999; box-shadow:0 8px 30px rgba(0,0,0,.5); border:1px solid var(--border); animation:toastIn .3s ease; pointer-events:none;}
     .toast.success{color:var(--accent);}
@@ -243,7 +212,6 @@
     .theme-option .theme-preview.dark-preview{background:#1a1a2e; color:#f2f5f8;}
     .theme-option .theme-preview.light-preview{background:#f0f2f5; color:#1a1a2e;}
 
-    .navitem[data-screen="screen-calls"] { display: none; }
     .field.error{border-color:var(--danger);}
   </style>
 </head>
@@ -277,7 +245,6 @@
       <button class="btn btn-primary" id="login-submit-btn" onclick="handleLogin()"><i class="fa-solid fa-sign-in-alt"></i> Sign In</button>
       <div class="divider">or</div>
       <button class="btn btn-outline social-btn" onclick="handleGoogleLogin()"><i class="fa-brands fa-google"></i> Continue with Google</button>
-      <button class="btn btn-outline social-btn" onclick="handleAppleLogin()"><i class="fa-brands fa-apple"></i> Continue with Apple</button>
       <div class="link-line" style="margin-top:auto; padding-top:20px;">Don't have an account? <a onclick="go('screen-signup')">Sign up</a></div>
     </div>
   </section>
@@ -364,11 +331,11 @@
         <p>Search by email or phone number to connect with new people.</p>
       </div>
       <div style="display:flex; gap:8px; padding:0 20px 14px;">
-        <button class="search-option-btn call-tab active" data-type="email" style="flex:1;">By Email</button>
-        <button class="search-option-btn call-tab" data-type="phone" style="flex:1;">By Phone</button>
+        <button class="search-option-btn call-tab active" data-type="email" style="flex:1; padding:10px; border-radius:12px; border:1px solid var(--border); background:var(--bg-card); color:var(--text); font-weight:600; cursor:pointer; font-family:inherit;">By Email</button>
+        <button class="search-option-btn call-tab" data-type="phone" style="flex:1; padding:10px; border-radius:12px; border:1px solid var(--border); background:var(--bg-card); color:var(--text); font-weight:600; cursor:pointer; font-family:inherit;">By Phone</button>
       </div>
       <div style="padding:0 20px 14px;">
-        <div class="field" style="margin:0;"><i class="fa-solid fa-magnifying-glass" style="color:var(--text-faint)"></i><input type="text" id="friend-search" placeholder="Search..."><i class="fa-solid fa-chevron-right" style="color:var(--text-faint); font-size:12px;"></i></div>
+        <div class="field" style="margin:0;"><i class="fa-solid fa-magnifying-glass" style="color:var(--text-faint)"></i><input type="text" id="friend-search" placeholder="Search..."></div>
       </div>
       <div id="users-list" style="padding:0 0 20px;">
         <div class="empty-state">
@@ -436,11 +403,10 @@
     </div>
   </section>
 
-  <!-- SETTINGS - COMPLETELY REWORKED -->
+  <!-- SETTINGS -->
   <section class="screen" id="screen-settings">
     <div class="topbar"><h1 class="grow">Settings</h1></div>
     <div class="content">
-      <!-- Profile Card - Clickable -->
       <div class="profile-card" onclick="openEditProfile()">
         <div class="avatar-placeholder" id="settings-avatar" style="width:56px;height:56px;font-size:20px;position:relative;">
           <span id="settings-avatar-text"></span>
@@ -450,7 +416,6 @@
         <i class="fa-solid fa-chevron-right" style="color:var(--text-faint); margin-left:auto;"></i>
       </div>
 
-      <!-- Account Settings -->
       <div class="settings-group">
         <div class="settings-row" onclick="openEditProfile()">
           <div class="ic"><i class="fa-solid fa-user"></i></div>
@@ -464,7 +429,6 @@
         </div>
       </div>
 
-      <!-- Theme -->
       <div class="settings-group">
         <div class="settings-row" onclick="openThemeSelector()">
           <div class="ic"><i class="fa-solid fa-palette"></i></div>
@@ -473,7 +437,6 @@
         </div>
       </div>
 
-      <!-- Chat Wallpaper -->
       <div class="settings-group">
         <div class="settings-row" onclick="openWallpaperSelector()">
           <div class="ic"><i class="fa-solid fa-image"></i></div>
@@ -482,7 +445,6 @@
         </div>
       </div>
 
-      <!-- Language -->
       <div class="settings-group">
         <div class="settings-row" onclick="openLanguageSelector()">
           <div class="ic"><i class="fa-solid fa-globe"></i></div>
@@ -496,7 +458,6 @@
         </div>
       </div>
 
-      <!-- Logout -->
       <div class="settings-group">
         <div class="settings-row danger" onclick="handleLogout()">
           <div class="ic"><i class="fa-solid fa-right-from-bracket"></i></div>
@@ -511,10 +472,6 @@
       <button class="navitem active" data-screen="screen-settings"><i class="fa-solid fa-gear"></i>Settings</button>
     </div>
   </section>
-
-  <!-- EDIT PROFILE MODAL (hidden, dynamically shown) -->
-  <!-- THEME SELECTOR MODAL (hidden, dynamically shown) -->
-  <!-- WALLPAPER SELECTOR MODAL (hidden, dynamically shown) -->
 
   <!-- CHAT SETTINGS -->
   <section class="screen" id="screen-chatsettings">
@@ -548,15 +505,15 @@
     uploadPreset: 'sayhi_uploads'
   };
 
-const firebaseConfig = {
-  apiKey: "AIzaSyB67uwRD7Qw8fsVin4tIlj5bPzYURMtst0",
-  authDomain: "sayhi-1243d.firebaseapp.com",
-  projectId: "sayhi-1243d",
-  storageBucket: "sayhi-1243d.firebasestorage.app",
-  messagingSenderId: "953532074332",
-  appId: "1:953532074332:web:b4f16e7ff324b05ff39999",
-  measurementId: "G-H4Y8GW54CY"
-};
+  const firebaseConfig = {
+    apiKey: "AIzaSyB67uwRD7Qw8fsVin4tIlj5bPzYURMtst0",
+    authDomain: "sayhi-1243d.firebaseapp.com",
+    projectId: "sayhi-1243d",
+    storageBucket: "sayhi-1243d.firebasestorage.app",
+    messagingSenderId: "953532074332",
+    appId: "1:953532074332:web:b4f16e7ff324b05ff39999",
+    measurementId: "G-H4Y8GW54CY"
+  };
 
   const SUPABASE_URL = 'https://luiigdnqgokuwlwwpirk.supabase.co';
   const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imx1aWlnZG5xZ29rdXdsd3dwaXJrIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODUzMTg0MzEsImV4cCI6MjEwMDg5NDQzMX0.VBAgM0binQNJ3l4fROxcReiAwl4E5CXxOScaWzEvK8I';
@@ -581,6 +538,7 @@ const firebaseConfig = {
   let currentTheme = 'dark';
   let currentWallpaper = '';
   let currentLanguage = 'English';
+  let isNavigatingAfterAuth = false;
 
   // Voice recording state
   let mediaRecorder = null;
@@ -718,15 +676,14 @@ const firebaseConfig = {
   function applyTheme(theme) {
     currentTheme = theme;
     document.body.classList.toggle('light-theme', theme === 'light');
-    document.getElementById('theme-status').textContent = theme === 'light' ? 'Light' : 'Dark';
+    const themeStatus = document.getElementById('theme-status');
+    if (themeStatus) themeStatus.textContent = theme === 'light' ? 'Light' : 'Dark';
     localStorage.setItem('sayhi_theme', theme);
   }
 
   function loadTheme() {
     const saved = localStorage.getItem('sayhi_theme');
-    if (saved) {
-      applyTheme(saved);
-    }
+    if (saved) applyTheme(saved);
   }
 
   function openThemeSelector() {
@@ -773,7 +730,6 @@ const firebaseConfig = {
     if (status) status.textContent = wp.name;
     if (chatStatus) chatStatus.textContent = wp.name;
     localStorage.setItem('sayhi_wallpaper', wallpaperId);
-    // Apply to chat
     const chatScroll = document.getElementById('chat-messages');
     if (chatScroll) {
       if (wp.url) {
@@ -796,9 +752,7 @@ const firebaseConfig = {
 
   function loadWallpaper() {
     const saved = localStorage.getItem('sayhi_wallpaper');
-    if (saved) {
-      applyWallpaper(saved);
-    }
+    if (saved) applyWallpaper(saved);
   }
 
   function openWallpaperSelector() {
@@ -852,7 +806,8 @@ const firebaseConfig = {
     const lang = languages.find(l => l.code === langCode);
     if (!lang) return;
     currentLanguage = lang.name;
-    document.getElementById('language-status').textContent = lang.name;
+    const langStatus = document.getElementById('language-status');
+    if (langStatus) langStatus.textContent = lang.name;
     localStorage.setItem('sayhi_language', langCode);
     showToast(`Language set to ${lang.name}`, 'success');
   }
@@ -863,7 +818,8 @@ const firebaseConfig = {
       const lang = languages.find(l => l.code === saved);
       if (lang) {
         currentLanguage = lang.name;
-        document.getElementById('language-status').textContent = lang.name;
+        const langStatus = document.getElementById('language-status');
+        if (langStatus) langStatus.textContent = lang.name;
       }
     }
   }
@@ -961,7 +917,6 @@ const firebaseConfig = {
         currentUser.profile_pic = result.url;
         updateSettingsUI(currentUser);
         showToast('Profile photo updated!', 'success');
-        // Refresh the edit modal if open
         const overlay = document.querySelector('.modal-overlay');
         if (overlay) overlay.remove();
         openEditProfile();
@@ -1055,8 +1010,28 @@ const firebaseConfig = {
   }
 
   // ============================================
-  // FIREBASE AUTH
+  // FIREBASE AUTH - FIXED WITH IMMEDIATE NAVIGATION
   // ============================================
+  async function navigateToHomeAfterAuth(firebaseUser) {
+    if (isNavigatingAfterAuth) return;
+    isNavigatingAfterAuth = true;
+    
+    try {
+      const profile = await loadCurrentUser(firebaseUser);
+      if (profile) {
+        currentUser = profile;
+        updateSettingsUI(profile);
+        go('screen-chats');
+        await loadChats();
+        setupRealtimeSubscriptions();
+      }
+    } catch (error) {
+      console.error('Navigation error:', error);
+    } finally {
+      isNavigatingAfterAuth = false;
+    }
+  }
+
   async function handleSignup() {
     const name = document.getElementById('signup-name').value.trim();
     const username = document.getElementById('signup-username').value.trim();
@@ -1089,10 +1064,13 @@ const firebaseConfig = {
     const btn = document.getElementById('signup-submit-btn');
     btn.disabled = true;
     btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Creating...';
+    
     try {
       const userCredential = await firebaseAuth.createUserWithEmailAndPassword(email, password);
       const firebaseUser = userCredential.user;
+      
       await firebaseUser.updateProfile({ displayName: name });
+      
       const profileData = {
         id: firebaseUser.uid,
         name, username, email, phone: phone || '',
@@ -1100,15 +1078,20 @@ const firebaseConfig = {
         last_seen: new Date().toISOString(),
         created_at: new Date().toISOString()
       };
+      
       const { error } = await supabaseClient.from('profiles').insert([profileData]);
       if (error && error.code !== '23505') throw error;
+      
       showToast('Welcome to SayHi! 🎉', 'success');
+      
+      // IMMEDIATELY NAVIGATE TO HOME
+      await navigateToHomeAfterAuth(firebaseUser);
+      
     } catch (error) {
       let msg = error.message;
       if (error.code === 'auth/email-already-in-use') msg = 'Email already registered';
       if (error.code === '23505') msg = 'Username already taken';
       showToast(msg, 'error');
-    } finally {
       btn.disabled = false;
       btn.innerHTML = '<i class="fa-solid fa-user-plus"></i> Create Account';
     }
@@ -1119,6 +1102,7 @@ const firebaseConfig = {
     const password = document.getElementById('login-password').value;
     document.getElementById('login-email-field').classList.remove('error');
     document.getElementById('login-password-field').classList.remove('error');
+    
     if (!email || !password) { 
       showToast('Please enter email and password', 'error');
       if (!email) document.getElementById('login-email-field').classList.add('error');
@@ -1130,19 +1114,26 @@ const firebaseConfig = {
       document.getElementById('login-email-field').classList.add('error');
       return;
     }
+    
     const btn = document.getElementById('login-submit-btn');
     btn.disabled = true;
     btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Signing In...';
+    
     try {
-      await firebaseAuth.signInWithEmailAndPassword(email, password);
+      const userCredential = await firebaseAuth.signInWithEmailAndPassword(email, password);
+      const firebaseUser = userCredential.user;
+      
       showToast('Welcome back! 👋', 'success');
+      
+      // IMMEDIATELY NAVIGATE TO HOME
+      await navigateToHomeAfterAuth(firebaseUser);
+      
     } catch (error) {
       let msg = 'Invalid email or password';
       if (error.code === 'auth/user-not-found') msg = 'No account found with this email';
       if (error.code === 'auth/wrong-password') msg = 'Incorrect password';
       if (error.code === 'auth/invalid-email') msg = 'Invalid email address';
       showToast(msg, 'error');
-    } finally {
       btn.disabled = false;
       btn.innerHTML = '<i class="fa-solid fa-sign-in-alt"></i> Sign In';
     }
@@ -1151,20 +1142,18 @@ const firebaseConfig = {
   async function handleGoogleLogin() {
     const provider = new firebase.auth.GoogleAuthProvider();
     try {
-      await firebaseAuth.signInWithPopup(provider);
+      const result = await firebaseAuth.signInWithPopup(provider);
+      const firebaseUser = result.user;
+      
       showToast('Welcome! 🎉', 'success');
+      
+      // IMMEDIATELY NAVIGATE TO HOME
+      await navigateToHomeAfterAuth(firebaseUser);
+      
     } catch (error) {
-      if (error.code !== 'auth/popup-closed-by-user') showToast('Google sign-in failed', 'error');
-    }
-  }
-
-  async function handleAppleLogin() {
-    const provider = new firebase.auth.OAuthProvider('apple.com');
-    try {
-      await firebaseAuth.signInWithPopup(provider);
-      showToast('Welcome! 🎉', 'success');
-    } catch (error) {
-      if (error.code !== 'auth/popup-closed-by-user') showToast('Apple sign-in failed', 'error');
+      if (error.code !== 'auth/popup-closed-by-user') {
+        showToast('Google sign-in failed', 'error');
+      }
     }
   }
 
@@ -1194,7 +1183,9 @@ const firebaseConfig = {
       historyStack.push('screen-onboarding');
       go('screen-onboarding');
       showToast('Logged out successfully', 'success');
-    } catch (e) { console.error('Logout error:', e); }
+    } catch (e) { 
+      console.error('Logout error:', e); 
+    }
   }
 
   // ============================================
@@ -1220,18 +1211,25 @@ const firebaseConfig = {
       if (error) throw error;
       await supabaseClient.from('profiles').update({ is_online: true, last_seen: new Date().toISOString() }).eq('id', profile.id);
       return profile;
-    } catch (e) { console.error('Load user error:', e); return null; }
+    } catch (e) { 
+      console.error('Load user error:', e); 
+      return null; 
+    }
   }
 
   function updateSettingsUI(profile) {
-    document.getElementById('settings-name').textContent = profile.name;
-    document.getElementById('settings-email').textContent = profile.email;
-    const avatarText = profile.name?.charAt(0).toUpperCase() || 'U';
+    if (!profile) return;
+    const nameEl = document.getElementById('settings-name');
+    const emailEl = document.getElementById('settings-email');
     const avatarEl = document.getElementById('settings-avatar-text');
-    if (avatarEl) avatarEl.textContent = avatarText;
-    // Also update chat avatar if chat is open
+    
+    if (nameEl) nameEl.textContent = profile.name || 'User';
+    if (emailEl) emailEl.textContent = profile.email || '';
+    if (avatarEl) avatarEl.textContent = (profile.name || 'U').charAt(0).toUpperCase();
+    
     if (currentChat) {
-      document.getElementById('chat-avatar').textContent = avatarText;
+      const chatAvatar = document.getElementById('chat-avatar');
+      if (chatAvatar) chatAvatar.textContent = (profile.name || 'U').charAt(0).toUpperCase();
     }
   }
 
@@ -1242,20 +1240,25 @@ const firebaseConfig = {
     if (!currentUser) return;
     const container = document.getElementById('chats-list');
     if (!container) return;
+    
     try {
       const { data: messages } = await supabaseClient.from('messages').select('*')
         .or(`sender_id.eq.${currentUser.id},receiver_id.eq.${currentUser.id}`)
         .order('created_at', { ascending: true });
+        
       const partnerIds = new Set();
       (messages || []).forEach(m => {
         if (m.sender_id !== currentUser.id) partnerIds.add(m.sender_id);
         if (m.receiver_id !== currentUser.id) partnerIds.add(m.receiver_id);
       });
+      
       if (partnerIds.size === 0) {
         container.innerHTML = '<div class="empty-state" style="padding-top:80px;"><i class="fa-solid fa-comment-dots"></i><h3>No Messages Yet</h3><p>Search for friends to start chatting!</p></div>';
         return;
       }
+      
       const { data: partners } = await supabaseClient.from('profiles').select('*').in('id', Array.from(partnerIds));
+      
       const chats = Array.from(partnerIds).map(pid => {
         const partner = (partners || []).find(p => p.id === pid);
         const msgs = (messages || []).filter(m => 
@@ -1266,6 +1269,7 @@ const firebaseConfig = {
         const unread = msgs.filter(m => m.receiver_id === currentUser.id && m.status !== 'read').length;
         return { partner, messages: msgs, last_message: last, unread_count: unread };
       }).sort((a, b) => (b.last_message ? new Date(b.last_message.created_at) : 0) - (a.last_message ? new Date(a.last_message.created_at) : 0));
+      
       container.innerHTML = '';
       chats.forEach(chat => {
         const lastMsg = chat.last_message;
@@ -1288,24 +1292,29 @@ const firebaseConfig = {
         div.addEventListener('click', () => openChat(chat));
         container.appendChild(div);
       });
-    } catch (e) { console.error('Load chats error:', e); }
+    } catch (e) { 
+      console.error('Load chats error:', e); 
+    }
   }
 
   async function openChat(chat) {
     currentChat = chat;
     document.getElementById('chat-name').textContent = chat.partner?.name || 'User';
     document.getElementById('chat-avatar').textContent = (chat.partner?.name || 'U').charAt(0).toUpperCase();
+    
     const statusEl = document.getElementById('chat-status');
     const dotEl = document.getElementById('chat-online-dot');
+    
     if (chat.partner?.is_online) {
       statusEl.textContent = 'Online';
       statusEl.style.color = 'var(--accent)';
-      dotEl.style.display = 'block';
+      if (dotEl) dotEl.style.display = 'block';
     } else {
       statusEl.textContent = 'Offline';
       statusEl.style.color = 'var(--text-faint)';
-      dotEl.style.display = 'none';
+      if (dotEl) dotEl.style.display = 'none';
     }
+    
     go('screen-chat');
     displayMessages();
     await markMessagesAsRead(chat.partner?.id);
@@ -1315,7 +1324,7 @@ const firebaseConfig = {
   function displayMessages() {
     const container = document.getElementById('chat-messages');
     if (!container) return;
-    // Apply wallpaper
+    
     const wp = wallpapers.find(w => w.id === currentWallpaper);
     if (wp && wp.url) {
       container.style.backgroundImage = wp.url;
@@ -1337,8 +1346,10 @@ const firebaseConfig = {
       container.innerHTML = '<div class="empty-state" style="padding-top:60px;"><i class="fa-solid fa-comments"></i><h3>Start a conversation</h3><p>Say Hi! 👋</p></div>';
       return;
     }
+    
     container.innerHTML = '';
     let lastDate = '';
+    
     currentChat.messages.forEach(msg => {
       const msgDate = new Date(msg.created_at).toLocaleDateString();
       if (msgDate !== lastDate) {
@@ -1350,6 +1361,7 @@ const firebaseConfig = {
       }
       renderMessage(msg, container);
     });
+    
     container.scrollTop = container.scrollHeight;
   }
 
@@ -1374,6 +1386,7 @@ const firebaseConfig = {
         <span class="ts">${time}${isSent ? ' ✓✓' : ''}</span>
       `;
       container.appendChild(div);
+      
       const audio = new Audio(audioUrl);
       const durationEl = div.querySelector('.duration');
       audio.addEventListener('loadedmetadata', () => {
@@ -1421,17 +1434,12 @@ const firebaseConfig = {
       return;
     }
 
-    if (textContent.match(/^https?:\/\/[^\s]+$/)) {
-      let isImage = false;
-      if (textContent.match(/\.(jpg|jpeg|png|gif|webp)(\?|$)/i)) isImage = true;
-      if (isImage) {
-        div.innerHTML = `<img src="${textContent}" alt="shared image" loading="lazy"><span class="ts">${time}${isSent ? ' ✓✓' : ''}</span>`;
-      } else {
-        div.innerHTML = `${escapeHtml(textContent)}<span class="ts">${time}${isSent ? ' ✓✓' : ''}</span>`;
-      }
+    if (textContent.match(/^https?:\/\/[^\s]+$/) && textContent.match(/\.(jpg|jpeg|png|gif|webp)(\?|$)/i)) {
+      div.innerHTML = `<img src="${textContent}" alt="shared image" loading="lazy"><span class="ts">${time}${isSent ? ' ✓✓' : ''}</span>`;
     } else {
       div.innerHTML = `${escapeHtml(textContent)}<span class="ts">${time}${isSent ? ' ✓✓' : ''}</span>`;
     }
+    
     container.appendChild(div);
   }
 
@@ -1474,8 +1482,10 @@ const firebaseConfig = {
     const input = document.getElementById('message-input');
     const content = input?.value.trim();
     if (!content || !currentChat) return;
+    
     const sendBtn = document.querySelector('.send-btn');
-    sendBtn.disabled = true;
+    if (sendBtn) sendBtn.disabled = true;
+    
     try {
       await supabaseClient.from('messages').insert([{
         sender_id: currentUser.id,
@@ -1483,15 +1493,22 @@ const firebaseConfig = {
         content: content,
         created_at: new Date().toISOString()
       }]);
+      
       input.value = '';
+      
       const { data: msgs } = await supabaseClient.from('messages').select('*')
         .or(`and(sender_id.eq.${currentUser.id},receiver_id.eq.${currentChat.partner.id}),and(sender_id.eq.${currentChat.partner.id},receiver_id.eq.${currentUser.id})`)
         .order('created_at');
+        
       currentChat.messages = msgs || [];
       displayMessages();
       setTimeout(() => loadChats(), 500);
-    } catch (e) { console.error('Send error:', e); showToast('Send failed', 'error'); } 
-    finally { sendBtn.disabled = false; }
+    } catch (e) { 
+      console.error('Send error:', e); 
+      showToast('Send failed', 'error'); 
+    } finally { 
+      if (sendBtn) sendBtn.disabled = false; 
+    }
   }
 
   async function sendVoiceMessage(audioBlob) {
@@ -1507,9 +1524,11 @@ const firebaseConfig = {
           content: voiceUrl,
           created_at: new Date().toISOString()
         }]);
+        
         const { data: msgs } = await supabaseClient.from('messages').select('*')
           .or(`and(sender_id.eq.${currentUser.id},receiver_id.eq.${currentChat.partner.id}),and(sender_id.eq.${currentChat.partner.id},receiver_id.eq.${currentUser.id})`)
           .order('created_at');
+          
         currentChat.messages = msgs || [];
         displayMessages();
         setTimeout(() => loadChats(), 500);
@@ -1555,7 +1574,9 @@ const firebaseConfig = {
       const overlay = document.querySelector('.modal-overlay');
       if (overlay) overlay.remove();
       showToast('Chat cleared', 'success');
-    } catch (e) { showToast('Failed to clear chat', 'error'); }
+    } catch (e) { 
+      showToast('Failed to clear chat', 'error'); 
+    }
   }
 
   // ============================================
@@ -1582,8 +1603,10 @@ const firebaseConfig = {
         }
         stream.getTracks().forEach(track => track.stop());
         const btn = document.getElementById('voice-btn');
-        btn.classList.remove('recording');
-        btn.innerHTML = '<i class="fa-solid fa-microphone"></i>';
+        if (btn) {
+          btn.classList.remove('recording');
+          btn.innerHTML = '<i class="fa-solid fa-microphone"></i>';
+        }
         if (recordingTimer) {
           clearInterval(recordingTimer);
           recordingTimer = null;
@@ -1597,15 +1620,19 @@ const firebaseConfig = {
       recordingDuration = 0;
       
       const btn = document.getElementById('voice-btn');
-      btn.classList.add('recording');
-      btn.innerHTML = '<i class="fa-solid fa-stop"></i>';
+      if (btn) {
+        btn.classList.add('recording');
+        btn.innerHTML = '<i class="fa-solid fa-stop"></i>';
+      }
       
       recordingTimer = setInterval(() => {
         recordingDuration++;
         const durationText = formatDuration(recordingDuration);
         const input = document.getElementById('message-input');
-        input.placeholder = `🔴 Recording... ${durationText}`;
-        input.disabled = true;
+        if (input) {
+          input.placeholder = `🔴 Recording... ${durationText}`;
+          input.disabled = true;
+        }
       }, 1000);
       
       showToast('Recording... tap again to stop', 'success');
@@ -1623,8 +1650,10 @@ const firebaseConfig = {
         recordingTimer = null;
       }
       const input = document.getElementById('message-input');
-      input.placeholder = 'Type a message...';
-      input.disabled = false;
+      if (input) {
+        input.placeholder = 'Type a message...';
+        input.disabled = false;
+      }
     }
   }
 
@@ -1710,8 +1739,7 @@ const firebaseConfig = {
       if (input) {
         input.value = result.url;
         input.focus();
-        input.select();
-        showToast('✅ File uploaded! Link added to input. Press Enter or Send to share.', 'success');
+        showToast('✅ File uploaded! Press Enter or Send to share.', 'success');
       }
     } catch (error) {
       console.error('Upload error:', error);
@@ -1743,7 +1771,6 @@ const firebaseConfig = {
       }
       
       currentUploadXHR.onload = () => {
-        currentUploadXHR = null;
         if (currentUploadXHR.status === 200) {
           const data = JSON.parse(currentUploadXHR.responseText);
           let url = data.secure_url;
@@ -1754,6 +1781,7 @@ const firebaseConfig = {
         } else {
           reject(new Error('Upload failed'));
         }
+        currentUploadXHR = null;
       };
       
       currentUploadXHR.onerror = () => { 
@@ -1801,23 +1829,26 @@ const firebaseConfig = {
       return;
     }
     if (type === 'email' && !isValidEmail(term)) {
-      container.innerHTML = '<div class="empty-state"><i class="fa-solid fa-exclamation-triangle"></i><h3>Invalid Email</h3><p>Please enter a valid email address (e.g., name@domain.com)</p></div>';
+      container.innerHTML = '<div class="empty-state"><i class="fa-solid fa-exclamation-triangle"></i><h3>Invalid Email</h3><p>Please enter a valid email address</p></div>';
       return;
     }
     if (type === 'phone' && !isValidPhone(term)) {
       container.innerHTML = '<div class="empty-state"><i class="fa-solid fa-exclamation-triangle"></i><h3>Invalid Phone</h3><p>Please enter a complete phone number (min 10 digits)</p></div>';
       return;
     }
-    if (!container) return;
+    
     container.innerHTML = '<div class="loading-spinner" style="margin-top:30px;"></div>';
+    
     try {
       let query = supabaseClient.from('profiles').select('*').neq('id', currentUser.id);
       query = type === 'email' ? query.ilike('email', `%${term}%`) : query.ilike('phone', `%${term}%`);
       const { data: users } = await query;
+      
       if (!users?.length) {
         container.innerHTML = '<div class="empty-state"><h3>No Users Found</h3><p>Try a different search</p></div>';
         return;
       }
+      
       container.innerHTML = '';
       users.forEach(user => {
         const div = document.createElement('div');
@@ -1850,6 +1881,7 @@ const firebaseConfig = {
       const { data: existing } = await supabaseClient.from('messages').select('*')
         .or(`and(sender_id.eq.${currentUser.id},receiver_id.eq.${user.id}),and(sender_id.eq.${user.id},receiver_id.eq.${currentUser.id})`)
         .limit(1);
+        
       if (!existing?.length) {
         await supabaseClient.from('messages').insert([{
           sender_id: currentUser.id,
@@ -1859,17 +1891,20 @@ const firebaseConfig = {
         }]);
         showToast(`Message sent to ${user.name}!`, 'success');
       }
+      
       const { data: msgs } = await supabaseClient.from('messages').select('*')
         .or(`and(sender_id.eq.${currentUser.id},receiver_id.eq.${user.id}),and(sender_id.eq.${user.id},receiver_id.eq.${currentUser.id})`)
         .order('created_at');
+        
       openChat({ partner: user, messages: msgs || [] });
       await loadChats();
-    } catch (e) { console.error('Start chat error:', e); showToast('Failed to start chat', 'error'); }
+    } catch (e) { 
+      console.error('Start chat error:', e); 
+      showToast('Failed to start chat', 'error'); 
+    }
   }
 
-  let profilePreviewUser = null;
   function showProfilePreview(user) {
-    profilePreviewUser = user;
     document.getElementById('pp-avatar').textContent = user.name.charAt(0).toUpperCase();
     document.getElementById('pp-name').textContent = user.name;
     document.getElementById('pp-email').textContent = user.email || user.phone || '';
@@ -1886,11 +1921,14 @@ const firebaseConfig = {
   async function generateImage() {
     const prompt = document.getElementById('ai-prompt')?.value.trim();
     if (!prompt) { showToast('Please describe the image you want to create', 'error'); return; }
+    
     const generateBtn = document.getElementById('generate-image-btn');
     const resultContainer = document.getElementById('image-result');
+    
     generateBtn.disabled = true;
     generateBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Generating...';
     resultContainer.innerHTML = '<div style="text-align:center; padding:40px;"><div class="loading-spinner"></div><p style="margin-top:10px; color:var(--text-dim);">Creating with FLUX AI...</p></div>';
+    
     try {
       const response = await fetch('https://sahi-api.tunixcompanyyoung-f0f.workers.dev', {
         method: 'POST',
@@ -1900,8 +1938,10 @@ const firebaseConfig = {
         },
         body: JSON.stringify({ prompt: prompt, model: '@cf/black-forest-labs/flux-1-schnell' })
       });
+      
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       const data = await response.json();
+      
       if (data.data && data.data[0] && data.data[0].b64_json) {
         const imageUrl = `data:image/png;base64,${data.data[0].b64_json}`;
         resultContainer.innerHTML = `
@@ -1913,6 +1953,7 @@ const firebaseConfig = {
             </div>
           </div>
         `;
+        
         imageHistory.unshift({ url: imageUrl, prompt: prompt, timestamp: Date.now() });
         if (imageHistory.length > 20) imageHistory = imageHistory.slice(0, 20);
         saveImageHistory();
@@ -1933,12 +1974,13 @@ const firebaseConfig = {
 
   async function shareGeneratedImage(imageUrl) {
     if (!currentChat) { showToast('Open a chat first to share images', 'error'); return; }
-    showToast('Sharing image...', 'success');
+    
     try {
       const response = await fetch(imageUrl);
       const blob = await response.blob();
       const file = new File([blob], `ai_image_${Date.now()}.png`, { type: 'image/png' });
       const result = await uploadToCloudinarySimple(file);
+      
       if (result && result.url) {
         await supabaseClient.from('messages').insert([{
           sender_id: currentUser.id,
@@ -1946,9 +1988,11 @@ const firebaseConfig = {
           content: result.url,
           created_at: new Date().toISOString()
         }]);
+        
         const { data: msgs } = await supabaseClient.from('messages').select('*')
           .or(`and(sender_id.eq.${currentUser.id},receiver_id.eq.${currentChat.partner.id}),and(sender_id.eq.${currentChat.partner.id},receiver_id.eq.${currentUser.id})`)
           .order('created_at');
+          
         currentChat.messages = msgs || [];
         displayMessages();
         go('screen-chat');
@@ -2141,13 +2185,15 @@ const firebaseConfig = {
     
     firebaseAuth.onAuthStateChanged(async (firebaseUser) => {
       if (firebaseUser) {
-        const profile = await loadCurrentUser(firebaseUser);
-        if (profile) {
-          currentUser = profile;
-          updateSettingsUI(profile);
-          go('screen-chats');
-          await loadChats();
-          setupRealtimeSubscriptions();
+        if (!currentUser || currentUser.id !== firebaseUser.uid) {
+          const profile = await loadCurrentUser(firebaseUser);
+          if (profile) {
+            currentUser = profile;
+            updateSettingsUI(profile);
+            go('screen-chats');
+            await loadChats();
+            setupRealtimeSubscriptions();
+          }
         }
       } else {
         currentUser = null;
@@ -2158,6 +2204,7 @@ const firebaseConfig = {
         go('screen-onboarding');
       }
     });
+    
     document.getElementById('login-email')?.addEventListener('keypress', (e) => {
       if (e.key === 'Enter') document.getElementById('login-password')?.focus();
     });
@@ -2169,7 +2216,6 @@ const firebaseConfig = {
   window.handleLogin = handleLogin;
   window.handleSignup = handleSignup;
   window.handleGoogleLogin = handleGoogleLogin;
-  window.handleAppleLogin = handleAppleLogin;
   window.handleLogout = handleLogout;
   window.confirmLogout = confirmLogout;
   window.sendMessage = sendMessage;
@@ -2183,7 +2229,6 @@ const firebaseConfig = {
   window.downloadFileFromUrl = downloadFileFromUrl;
   window.clearCurrentChat = clearCurrentChat;
   window.confirmClearChat = confirmClearChat;
-  window.showEditProfileModal = openEditProfile;
   window.openEditProfile = openEditProfile;
   window.openThemeSelector = openThemeSelector;
   window.openWallpaperSelector = openWallpaperSelector;
